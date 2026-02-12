@@ -3513,7 +3513,7 @@
   "projectFileDependencyGroups": {
     "net9.0": [
       "Microsoft.AspNetCore.SignalR.Core >= 1.1.0",
-      "Microsoft.EntityFrameworkCore >= 9.0.0-preview.1.24080.5",
+      "Microsoft.EntityFrameworkCore >= 9.0.0-preview.1.24081.2",
       "Microsoft.EntityFrameworkCore.Sqlite >= 9.0.0-preview.1.24080.5",
       "Microsoft.EntityFrameworkCore.Tools >= 9.0.0-preview.1.24080.5"
     ]
@@ -3567,7 +3567,7 @@
           },
           "Microsoft.EntityFrameworkCore": {
             "target": "Package",
-            "version": "[9.0.0-preview.1.24080.5, )"
+            "version": "[9.0.0-preview.1.24081.2, )"
           },
           "Microsoft.EntityFrameworkCore.Sqlite": {
             "target": "Package",
@@ -3608,17 +3608,7 @@
       "code": "NU1603",
       "level": "Warning",
       "warningLevel": 1,
-      "message": "ChatApp depende de Microsoft.EntityFrameworkCore (>= 9.0.0-preview.1.24080.5), pero no se encontró Microsoft.EntityFrameworkCore 9.0.0-preview.1.24080.5. Microsoft.EntityFrameworkCore 9.0.0-preview.1.24081.2 se resolvió en su lugar.",
-      "libraryId": "Microsoft.EntityFrameworkCore",
-      "targetGraphs": [
-        "net9.0"
-      ]
-    },
-    {
-      "code": "NU1603",
-      "level": "Warning",
-      "warningLevel": 1,
-      "message": "ChatApp depende de Microsoft.EntityFrameworkCore.Sqlite (>= 9.0.0-preview.1.24080.5), pero no se encontró Microsoft.EntityFrameworkCore.Sqlite 9.0.0-preview.1.24080.5. Microsoft.EntityFrameworkCore.Sqlite 9.0.0-preview.1.24081.2 se resolvió en su lugar.",
+      "message": "ChatApp depends on Microsoft.EntityFrameworkCore.Sqlite (>= 9.0.0-preview.1.24080.5) but Microsoft.EntityFrameworkCore.Sqlite 9.0.0-preview.1.24080.5 was not found. Microsoft.EntityFrameworkCore.Sqlite 9.0.0-preview.1.24081.2 was resolved instead.",
       "libraryId": "Microsoft.EntityFrameworkCore.Sqlite",
       "targetGraphs": [
         "net9.0"
@@ -3628,7 +3618,7 @@
       "code": "NU1603",
       "level": "Warning",
       "warningLevel": 1,
-      "message": "ChatApp depende de Microsoft.EntityFrameworkCore.Tools (>= 9.0.0-preview.1.24080.5), pero no se encontró Microsoft.EntityFrameworkCore.Tools 9.0.0-preview.1.24080.5. Microsoft.EntityFrameworkCore.Tools 9.0.0-preview.1.24081.2 se resolvió en su lugar.",
+      "message": "ChatApp depends on Microsoft.EntityFrameworkCore.Tools (>= 9.0.0-preview.1.24080.5) but Microsoft.EntityFrameworkCore.Tools 9.0.0-preview.1.24080.5 was not found. Microsoft.EntityFrameworkCore.Tools 9.0.0-preview.1.24081.2 was resolved instead.",
       "libraryId": "Microsoft.EntityFrameworkCore.Tools",
       "targetGraphs": [
         "net9.0"

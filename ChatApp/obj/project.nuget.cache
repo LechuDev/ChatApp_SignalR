@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "a95Hh4AiYGk=",
+  "dgSpecHash": "0Q9FMvLISMk=",
   "success": true,
   "projectFilePath": "C:\\Users\\jafj_\\Desktop\\Portfolio\\C#\\Fase 2 - Web y APIs\\11Chat en tiemp real\\ChatApp\\ChatApp.csproj",
   "expectedPackageFiles": [
@@ -74,19 +74,7 @@
     {
       "code": "NU1603",
       "level": "Warning",
-      "message": "ChatApp depende de Microsoft.EntityFrameworkCore (>= 9.0.0-preview.1.24080.5), pero no se encontró Microsoft.EntityFrameworkCore 9.0.0-preview.1.24080.5. Microsoft.EntityFrameworkCore 9.0.0-preview.1.24081.2 se resolvió en su lugar.",
-      "projectPath": "C:\\Users\\jafj_\\Desktop\\Portfolio\\C#\\Fase 2 - Web y APIs\\11Chat en tiemp real\\ChatApp\\ChatApp.csproj",
-      "warningLevel": 1,
-      "filePath": "C:\\Users\\jafj_\\Desktop\\Portfolio\\C#\\Fase 2 - Web y APIs\\11Chat en tiemp real\\ChatApp\\ChatApp.csproj",
-      "libraryId": "Microsoft.EntityFrameworkCore",
-      "targetGraphs": [
-        "net9.0"
-      ]
-    },
-    {
-      "code": "NU1603",
-      "level": "Warning",
-      "message": "ChatApp depende de Microsoft.EntityFrameworkCore.Sqlite (>= 9.0.0-preview.1.24080.5), pero no se encontró Microsoft.EntityFrameworkCore.Sqlite 9.0.0-preview.1.24080.5. Microsoft.EntityFrameworkCore.Sqlite 9.0.0-preview.1.24081.2 se resolvió en su lugar.",
+      "message": "ChatApp depends on Microsoft.EntityFrameworkCore.Sqlite (>= 9.0.0-preview.1.24080.5) but Microsoft.EntityFrameworkCore.Sqlite 9.0.0-preview.1.24080.5 was not found. Microsoft.EntityFrameworkCore.Sqlite 9.0.0-preview.1.24081.2 was resolved instead.",
       "projectPath": "C:\\Users\\jafj_\\Desktop\\Portfolio\\C#\\Fase 2 - Web y APIs\\11Chat en tiemp real\\ChatApp\\ChatApp.csproj",
       "warningLevel": 1,
       "filePath": "C:\\Users\\jafj_\\Desktop\\Portfolio\\C#\\Fase 2 - Web y APIs\\11Chat en tiemp real\\ChatApp\\ChatApp.csproj",
@@ -98,7 +86,7 @@
     {
       "code": "NU1603",
       "level": "Warning",
-      "message": "ChatApp depende de Microsoft.EntityFrameworkCore.Tools (>= 9.0.0-preview.1.24080.5), pero no se encontró Microsoft.EntityFrameworkCore.Tools 9.0.0-preview.1.24080.5. Microsoft.EntityFrameworkCore.Tools 9.0.0-preview.1.24081.2 se resolvió en su lugar.",
+      "message": "ChatApp depends on Microsoft.EntityFrameworkCore.Tools (>= 9.0.0-preview.1.24080.5) but Microsoft.EntityFrameworkCore.Tools 9.0.0-preview.1.24080.5 was not found. Microsoft.EntityFrameworkCore.Tools 9.0.0-preview.1.24081.2 was resolved instead.",
       "projectPath": "C:\\Users\\jafj_\\Desktop\\Portfolio\\C#\\Fase 2 - Web y APIs\\11Chat en tiemp real\\ChatApp\\ChatApp.csproj",
       "warningLevel": 1,
       "filePath": "C:\\Users\\jafj_\\Desktop\\Portfolio\\C#\\Fase 2 - Web y APIs\\11Chat en tiemp real\\ChatApp\\ChatApp.csproj",
